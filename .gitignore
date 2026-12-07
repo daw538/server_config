@@ -56,3 +56,6 @@ Thumbs.db
 # Local configuration
 .env.local
 .env.*.local
+
+# AgentRQ workspace credentials (token lives in env, not here)
+.mcp.json
